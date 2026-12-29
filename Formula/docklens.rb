@@ -5,21 +5,21 @@
 class Docklens < Formula
   desc "A terminal UI for managing Docker containers, images, volumes, and networks."
   homepage "https://github.com/L-Jayawardhana/DockLens"
-  version "2.0.0"
+  version "2.1.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/L-Jayawardhana/DockLens/releases/download/v2.0.0/docklens_2.0.0_darwin_amd64.tar.gz"
-      sha256 "bc84fa6ec736ab944256b5ebacb9a346615931fc7485ab630531598ee4a3c2d5"
+      url "https://github.com/L-Jayawardhana/DockLens/releases/download/v2.1.0/docklens_2.1.0_darwin_amd64.tar.gz"
+      sha256 "317ee243b1d2bd9db86df955ac250466695bdb112831196a6a1349265cefa72c"
 
       define_method(:install) do
         bin.install "docklens"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/L-Jayawardhana/DockLens/releases/download/v2.0.0/docklens_2.0.0_darwin_arm64.tar.gz"
-      sha256 "19bd88f0b0e56d2aa3f2e38f930cb8f6913f71050fefa6a27df146aaa8348d53"
+      url "https://github.com/L-Jayawardhana/DockLens/releases/download/v2.1.0/docklens_2.1.0_darwin_arm64.tar.gz"
+      sha256 "27dbc3475a5780787f9b4b4e8a4b8b691e4197ee6764c8b2686b3583975dc73c"
 
       define_method(:install) do
         bin.install "docklens"
@@ -29,15 +29,15 @@ class Docklens < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/L-Jayawardhana/DockLens/releases/download/v2.0.0/docklens_2.0.0_linux_amd64.tar.gz"
-      sha256 "bed6f1a5f222a8a6e4478cdc7ab42b8a1abacbc8144a42e9c496a575dd5eccf6"
+      url "https://github.com/L-Jayawardhana/DockLens/releases/download/v2.1.0/docklens_2.1.0_linux_amd64.tar.gz"
+      sha256 "70522652a9021f48261dce4439693cdacd8130425e590aa666aa18eade5f4921"
       define_method(:install) do
         bin.install "docklens"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/L-Jayawardhana/DockLens/releases/download/v2.0.0/docklens_2.0.0_linux_arm64.tar.gz"
-      sha256 "cb9c250ecbb0559933fb54f77dad8de89fd47d3583589c6f9e9dff8b01f876d1"
+      url "https://github.com/L-Jayawardhana/DockLens/releases/download/v2.1.0/docklens_2.1.0_linux_arm64.tar.gz"
+      sha256 "7c53c5eb35c22c179e786922b793648723bf26b242ab454af6119055f6928758"
       define_method(:install) do
         bin.install "docklens"
       end
